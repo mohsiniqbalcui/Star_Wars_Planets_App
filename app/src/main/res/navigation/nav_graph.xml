@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/planetsFragment">
+
+    <fragment
+        android:id="@+id/planetsFragment"
+        android:name="com.example.starwarsplanetsapp.ui.planets.PlanetsFragment"
+        android:label="Star Wars Planets"
+        tools:layout="@layout/fragment_planets">
+
+        <action
+            android:id="@+id/action_planetsFragment_to_planetDetailFragment"
+            app:destination="@id/planetDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/planetDetailFragment"
+        android:name="com.example.starwarsplanetsapp.ui.planetdetail.PlanetDetailFragment"
+        android:label="Planet Details"
+        tools:layout="@layout/fragment_planet_detail">
+        <argument
+            android:name="planetName"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+</navigation>
